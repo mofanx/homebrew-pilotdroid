@@ -6,13 +6,13 @@
 class Pilotdroid < Formula
   desc "Android automation: persistent device-side agent + binary protocol CLI"
   homepage "https://github.com/mofanx/pilotdroid"
-  version "0.11.0"
+  version "0.11.1"
   license "MIT"
 
   on_macos do
     depends_on arch: :arm64
     url "https://github.com/mofanx/pilotdroid/releases/download/v0.11.0/pilotdroid-cli-macos-arm64"
-    sha256 "6ec61d8a374675037d3a4f901a02a366eede6f384e2dd51111ce2d8610a917b2"
+    sha256 "8d846bcdc2680bdcf18e30a7f0b589e632f4df0265aec04248e3643e3203e0ef"
 
     def install
       bin.install "pilotdroid-cli-macos-arm64" => "pilotdroid-cli"
